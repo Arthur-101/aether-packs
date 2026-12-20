@@ -30,6 +30,11 @@
       "version": "2026.12.12",
       "sha256": "aa6fb6e8a4df71846e9a513bdfb011878106625e25fb4e66063e8d4bd39434d7",
       "size": 23440412
+    },
+    "dictionary": {
+      "version": "2026.12.20",
+      "sha256": "9dc5f89d23400b2c98283d7ef888b2ff68648e60bd84a6c3eec20062baa0f9b2",
+      "size": 5091919
     }
   }
 }

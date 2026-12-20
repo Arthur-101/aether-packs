@@ -143,6 +143,38 @@
         "url": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12"
       },
       "description": "Video and audio downloads from YouTube, X/Twitter, Reddit, Instagram, TikTok, Vimeo, and 1,000+ sites. Optional: direct file, image, and video links work without it."
+    },
+    {
+      "id": "dictionary",
+      "name": "Reference · Dictionary",
+      "kind": "reference",
+      "backend": "",
+      "version": "2026.12.20",
+      "size": 5091919,
+      "installed_size": 26906277,
+      "min_app_version": "0.1.0",
+      "recommended": false,
+      "required": [
+        "a.json",
+        "pack.json",
+        "LICENSE.txt"
+      ],
+      "how_to_use": [
+        "define <word>",
+        "def <word>",
+        "meaning of <word>",
+        "what does <word> mean",
+        "<word> mean",
+        "<word> means",
+        "<word>?",
+        "<word> (single word)"
+      ],
+      "build": {
+        "type": "manual",
+        "source": "wordset/wordset-dictionary (CC-BY-SA-4.0; Princeton WordNet 3.0)",
+        "url": "https://github.com/wordset/wordset-dictionary"
+      },
+      "description": "Offline English dictionary (108,119 words, 37,491 examples) for Universal Input. Optional: online lookup works and caches words without it. Keywords: define <word>, def <word>, <word> mean/means, <word>?, or single word."
     }
   ]
 }

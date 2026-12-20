@@ -12,6 +12,7 @@ records the exact terms so a published archive is always accounted for.
 | `espeak-ng` | **GPL-3.0-or-later** | https://github.com/espeak-ng/espeak-ng — ship the licence text and a written offer for the corresponding source. |
 | `stt-phonon2` | Runtime **Apache-2.0**; model weights **CC-BY-4.0** | See *stt-phonon2* below. |
 | `ffmpeg` | **LGPL-3.0-or-later** | https://github.com/FFmpeg/FFmpeg — ship the licence text and a written offer for the corresponding source. |
+| `dictionary` | **CC-BY-SA-4.0** (Wordset) + **WordNet 3.0** (Princeton University) | https://github.com/wordset/wordset-dictionary — ship `LICENSE.txt` with the archive. |
 
 ## engine-*
 
@@ -111,3 +112,19 @@ does not build this pack; the payload is staged by hand from the recorded source
 (see the README), and `SOURCE_OFFER.txt` is generated from
 `assets/ffmpeg/SOURCE_OFFER.template.txt`, substituting the pack version and the
 publication date so the three-year offer window starts on the release day.
+
+## dictionary
+
+Sharded A–Z offline English dictionary derived from
+`wordset/wordset-dictionary` (https://github.com/wordset/wordset-dictionary):
+
+- Wordset additions are licensed under **CC-BY-SA-4.0**
+  (http://creativecommons.org/licenses/by-sa/4.0/legalcode).
+- Base lexical data is derived from **WordNet Release 3.0**, Copyright 2006 by
+  Princeton University (permissive licence with required copyright notice and
+  disclaimer).
+
+Every archive ships the full upstream `LICENSE` text as `LICENSE.txt` along
+with `pack.json` recording the source repository, version, and Universal Input
+usage keywords. It is plain JSON data read on demand and does not affect the
+Apache-2.0 licence of the base app.
