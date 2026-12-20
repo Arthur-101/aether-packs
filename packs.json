@@ -123,6 +123,26 @@
         "url": "https://github.com/FFmpeg/FFmpeg/tree/5a1f107b4c78318f318897900acad1b6c6aa3f9d"
       },
       "description": "Video and audio compression, probing, and format conversion. Optional: media tools fall back to a system FFmpeg when this pack is not installed."
+    },
+    {
+      "id": "yt-dlp",
+      "name": "Media · yt-dlp",
+      "kind": "media",
+      "backend": "",
+      "version": "2026.12.12",
+      "size": 23440412,
+      "installed_size": 23678171,
+      "min_app_version": "0.1.0",
+      "recommended": false,
+      "required": [
+        "bin/yt-dlp.exe"
+      ],
+      "build": {
+        "type": "manual",
+        "source": "yt-dlp official standalone Windows binary (The Unlicense)",
+        "url": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12"
+      },
+      "description": "Video and audio downloads from YouTube, X/Twitter, Reddit, Instagram, TikTok, Vimeo, and 1,000+ sites. Optional: direct file, image, and video links work without it."
     }
   ]
 }
